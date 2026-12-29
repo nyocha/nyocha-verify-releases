@@ -16,10 +16,10 @@ source is private; nothing here is the SDK.
 
 | Platform | Status | |
 |---|---|---|
-| **iOS** | Published | `.package(url: "https://github.com/nyocha/nyocha-verify-swift", exact: "0.1.0-alpha03")` |
+| **iOS** | Published | `.package(url: "https://github.com/nyocha/nyocha-verify-swift", exact: "0.1.0-alpha04")` |
 | **Android** | Published | `implementation("io.github.nyocha:nyocha-verify:0.1.0-alpha09")` |
 | **Web** | Published | `npm install @nyocha/verify-web@0.1.0-alpha.5` |
-| **React Native** | Published | `npm install @nyocha/verify-react-native@0.1.0-alpha.5` |
+| **React Native** | Published | `npm install @nyocha/verify-react-native@0.1.0-alpha.6` |
 | **Flutter** | Not published | Builds and runs on both platforms; not yet on pub.dev |
 
 `exact:` on iOS, not `from:` — a `from:` requirement skips prereleases and
@@ -78,6 +78,16 @@ and no standalone CocoaPods pod.
 
 **The `armeabi-v7a` and `x86_64` ABIs ship in the artifact.** The second is for
 the emulator; exclude it from release bundles.
+
+## Reverse engineering
+
+The engine ships only as compiled machine code and model weights; no
+engine source is in any package. The iOS static library is partial-linked
+so its internal symbols are stripped from the table -- `nm` on a slice
+shows the public API and nothing else. The Android `.so` exports only its
+JNI entry points. Model weights are inherent to on-device inference and
+cannot be withheld; the protection against unlicensed use is the receipt
+stamp and watermark, not weight secrecy.
 
 ## Licensing
 
