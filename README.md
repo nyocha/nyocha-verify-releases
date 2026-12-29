@@ -7,6 +7,7 @@ One C++17 engine behind five platform bindings. This repository carries the
 licence, the release notes and the issue tracker for integrators. The engine
 source is private; nothing here is the SDK.
 
+- **Working samples:** [nyocha-verify-samples](https://github.com/nyocha/nyocha-verify-samples) — one per platform, each installing the SDK the way you would
 - **Bugs and questions:** [open an issue](https://github.com/nyocha/nyocha-verify-releases/issues)
 - **Production licensing:** nyochalens@gmail.com
 - **Licence:** [LICENSE](LICENSE)
@@ -34,6 +35,11 @@ repositories {
 ```
 
 The React Native package adds that repository for you.
+
+A minimal, building integration for each platform lives in
+**[nyocha-verify-samples](https://github.com/nyocha/nyocha-verify-samples)**.
+Every one of them was built or type-checked against the versions in the table
+above.
 
 ### Camera permission is yours to request
 
