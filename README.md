@@ -18,8 +18,8 @@ source is private; nothing here is the SDK.
 |---|---|---|
 | **iOS** | Published | `.package(url: "https://github.com/nyocha/nyocha-verify-swift", exact: "0.1.0-alpha04")` |
 | **Android** | Published | `implementation("io.github.nyocha:nyocha-verify:0.1.0-alpha09")` |
-| **Web** | Published | `npm install @nyocha/verify-web@0.1.0-alpha.5` |
-| **React Native** | Published | `npm install @nyocha/verify-react-native@0.1.0-alpha.6` |
+| **Web** | Published | `npm install @nyocha/verify-web@0.1.0-alpha.6` |
+| **React Native** | Published | `npm install @nyocha/verify-react-native@0.1.0-alpha.7` |
 | **Flutter** | Published | `flutter pub add nyocha_verify` |
 
 `exact:` on iOS, not `from:` — a `from:` requirement skips prereleases and
