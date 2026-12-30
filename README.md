@@ -94,8 +94,8 @@ stamp and watermark, not weight secrecy.
 The SDK runs with **no licence key**, for any bundle id or domain, and does not
 expire. That is a free tier, not a trial clock.
 
-Unlicensed builds announce themselves. Every proof receipt is stamped
-`sandbox`, and a production verifier refuses those. On Android and web a
+Unlicensed builds announce themselves. Every capture receipt is stamped
+`sandbox`. On Android and web a
 **TEST MODE — NOT FOR PRODUCTION** watermark is drawn over the preview, which
 also names the address below; on iOS there is no watermark yet, so the receipt
 stamp is the only signal.
@@ -108,19 +108,15 @@ conversation rather than a configuration step:
 Include your application id and bundle id, the platforms you ship on, and
 roughly what monthly volume you expect.
 
-## Verifying receipts
+## Capture receipts
 
-A receipt is signed on the device and verified by your backend. Reference
-verifiers in Node, Python, Go and PHP ship with the SDK; they are about forty
-lines each and have no dependency on us at runtime.
-
-Receipts stamped `sandbox` must be refused in production. That is the default
-in every reference verifier, and overriding it defeats the point of the
-signature.
+Each completed verification carries a signed receipt (`proofToken`). Keep it
+with the verification record if you need a tamper-evident audit trail. Sandbox
+builds stamp it `sandbox`.
 
 ## Release notes
 
-### 0.1.0-alpha09 / alpha03 / alpha.5
+### 0.1.0-alpha09 / alpha04 / alpha.6
 
 **Blink and open-mouth were unpassable on most cameras.** Both are measured as
 a vertical landmark distance over a horizontal one, and landmark coordinates
