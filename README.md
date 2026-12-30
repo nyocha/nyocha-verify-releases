@@ -20,7 +20,7 @@ source is private; nothing here is the SDK.
 | **Android** | Published | `implementation("io.github.nyocha:nyocha-verify:0.1.0-alpha09")` |
 | **Web** | Published | `npm install @nyocha/verify-web@0.1.0-alpha.5` |
 | **React Native** | Published | `npm install @nyocha/verify-react-native@0.1.0-alpha.6` |
-| **Flutter** | Not published | Builds and runs on both platforms; not yet on pub.dev |
+| **Flutter** | Published | `flutter pub add nyocha_verify` |
 
 `exact:` on iOS, not `from:` — a `from:` requirement skips prereleases and
 resolves nothing while every published version is an `-alpha` tag.
